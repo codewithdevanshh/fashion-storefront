@@ -1,8 +1,20 @@
-# Clothing Store · React storefront
+# Fashion Storefront
 
 Browse a catalogue of 132 products, filter by preference, inspect sizes and reviews, then add items to a cart or wishlist. This project focuses on how a storefront coordinates navigation, shared state and a local mock API.
 
 **React 18 · Redux Toolkit · React Router · Vite · Tailwind CSS · JSON Server**
+
+## One shopping session
+
+```mermaid
+flowchart LR
+  A["Search or filter"] --> B["JSON Server"]
+  B --> C["Product detail"]
+  C --> D["Cart"]
+  C --> E["Wishlist"]
+```
+
+**Try it locally** — Open a product from the filtered list, select an available size and add it to the cart. Change the quantity and check that the subtotal changes with it. The [Redux store](Frontend/src/store.js) connects the cart, wishlist and account state.
 
 ## Start the storefront
 
